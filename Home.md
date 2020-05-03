@@ -21,8 +21,9 @@ to update the wiki.
 - [Entry](1-entry) - How Javascript Bundles are defined and files that can be included
 - [HTML](2-html) - How HTML files are created and the processes we use to ensure quality
 - [CSS](3-css) - CSS Normalization, Processing and Frameworks
-- [Helpers](4-helpers) - Javascript Helper Classes and Code that can be used
-- [Github Actions](5-scripts) - Notes about Actions run on to ensure quality
-- [Test](6-test) - How testing is configured and how to run tests
+- [Images](4-img) - Including images and SVG icons from free library
+- [Helpers](5-helpers) - Javascript Helper Classes and Code that can be used
+- [Github Actions](6-scripts) - Notes about Actions run on to ensure quality
+- [Test](7-test) - How testing is configured and how to run tests
 
 .
