@@ -17,13 +17,18 @@ to update the wiki.
 
 ### Table of Contents
 
-- [Setup](0-setup) - dependencies and how to install and start development (eventually production?)
-- [Entry](1-entry) - How Javascript Bundles are defined and files that can be included
-- [HTML](2-html) - How HTML files are created and the processes we use to ensure quality
-- [CSS](3-css) - CSS Normalization, Processing and Frameworks
-- [Images](4-img) - Including images and SVG icons from free library
-- [Helpers](5-helpers) - Javascript Helper Classes and Code that can be used
-- [Github Actions](6-scripts) - Notes about Actions run on to ensure quality
-- [Test](7-test) - How testing is configured and how to run tests
+- [Setup](00-setup) - dependencies and how to install and start development (eventually production?)
+- [Entry](01-entry) - How Javascript Bundles are defined and files that can be included
+- [HTML](02-html) - How HTML files are created and the processes we use to ensure quality
+- [CSS](03-css) - CSS Normalization, Processing and Frameworks
+- [Images](04-img) - Including images and SVG icons from free library
+- [Helpers](05-helpers) - Javascript Helper Classes and Code that is used in the project
+- [Static HTML Components](06-static) - HTML Components that are generated during the build process
+- [Dynamic HTML Components](07-components) - HTML/JS Components that are created with Handlebars dynamically during runtimes
+- [Github Actions](08-scripts) - Notes about Actions run on to ensure quality
+- [Testing](09-test) - How testing is configured and how to run tests
+- [Custom Webpack Loaders](10-loaders) - Explaining how we configure webpack loaders to generate the application
+
+
 
 .
